@@ -21,7 +21,7 @@ version: 0.1.0
 
 dependencies:
   calm:
-    git: codeillusioncom/calm
+    git: codeillusion-com/calm
     # path: ../calm
 ```
 
